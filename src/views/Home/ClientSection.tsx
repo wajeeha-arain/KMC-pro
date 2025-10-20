@@ -9,7 +9,6 @@ import {
 } from "react-icons/md";
 import { clientsData } from "@/Component/Date/Services";
 
-// ✅ Swiper imports
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination } from "swiper/modules";
 import type { Swiper as SwiperType } from "swiper";
